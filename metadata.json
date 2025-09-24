@@ -1,0 +1,5 @@
+{
+  "name": "ai Python Quiz Master",
+  "description": "Generate and take quizzes on any topic related to Python programming. This tool uses AI to create questions and provide intelligent, detailed feedback on your answers.",
+  "requestFramePermissions": []
+}
